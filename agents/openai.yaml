@@ -1,0 +1,4 @@
+interface:
+  display_name: "印尼虾皮手镯主图"
+  short_description: "无需参考图也能生成印尼虾皮白底手镯商品主图与三个成品版本"
+  default_prompt: "Use $shopee-indonesia-bracelet-main-image with 1–5 bracelet product photos to generate three 800×800 Shopee Indonesia white-background main images; a layout reference is optional."
